@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Module 4 | AI Horizon</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&family=Manrope:wght@400;500;600;700&family=Unbounded:wght@500;600;800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-mod="4">
+<div class="topbar"><strong>AI Horizon</strong><button class="side-btn" id="menu" aria-label="Open menu">Menu</button></div>
+<aside>
+ <h1><span>AI Horizon</span></h1>
+ <nav>
+  <a href="index.html">Home dashboard</a>
+  <a href="module1.html">Module 1: ML fundamentals</a>
+  <a href="module2.html">Module 2: Generative AI</a>
+  <a href="module3.html">Module 3: AI ethics</a>
+  <a href="module4.html" class="active">Module 4: AI in the real world</a>
+  <a href="glossary.html">Glossary</a>
+  <a href="references.html">References</a>
+ </nav>
+ <div class="progress-box">
+  <h4>Academy progress</h4>
+  <div class="bar"><div class="fill" id="bar"></div></div>
+  <div id="pct">0% complete</div>
+  <div id="badges" style="margin:6px 0 10px">Badges: none yet</div>
+  <button class="side-btn" id="theme">Toggle light/dark</button>
+ </div>
+</aside>
+<main>
+<div class="art" data-art="4"></div>
+<h2>Module 4: AI in the real world</h2>
+<p class="lead">AI is already part of daily life, so the skills that matter most are knowing where it helps, where it fails, and how to check its work.</p>
+<h3>Lessons</h3>
+<details open><summary>Where AI is used today</summary><p>AI already works behind the scenes in daily life. Streaming services and online stores recommend what to watch or buy. Maps predict traffic and suggest routes. Phones unlock with face recognition and turn speech into text. Banks use models to flag unusual card activity, and hospitals use image analysis to help doctors spot signs of disease on scans.</p><p>Many of these systems are narrow AI, built to do one task well. A route planner cannot write an essay, and a scan-reading model cannot plan your week. Even broad tools like chatbots are uneven: strong at some tasks and unreliable at others. Knowing this helps you set realistic expectations for what a tool can do.</p></details>
+<details><summary>Hallucinations and limits</summary><p>Generative models are designed to produce text that sounds plausible, not text that is guaranteed to be true. When a model lacks the right information, it can still produce a confident, fluent answer that is wrong. This is called a hallucination. It may invent a statistic, a quotation, or even a source that does not exist.</p><p>Other limits matter too. Models have a training cutoff, so they may not know recent events unless they are connected to search. They can be sensitive to wording, and they can reflect biases in their training data. None of this makes AI useless, but it does mean the output is a draft to verify, not a final authority, especially for health, legal, financial, or academic work.</p></details>
+<details><summary>Checking AI output</summary><p>Treat AI output the way you would treat a claim from a stranger online: useful, but unverified. A simple routine helps. First, ask what in the answer could be checked, such as names, dates, numbers, and quotes. Second, confirm the important parts with a reliable source like an official site, a textbook, or a published study. Third, if the model cites a source, open it and make sure it exists and actually says what the model claims.</p><p>Asking the model to explain its reasoning or show its uncertainty can reveal weak spots, but it does not replace outside checking. When a claim matters, two independent sources are better than one. In school and competitions, also follow the rules for disclosing when you used AI.</p></details>
+<details><summary>Choosing the right tool</summary><p>Not every problem needs AI. If the rules are clear and fixed, like calculating sales tax, ordinary code is cheaper, faster, and fully predictable. Machine learning shines when the pattern is too complicated to write as rules but you have plenty of examples, such as sorting photos or predicting demand. Generative AI is a strong fit for drafting, summarizing, brainstorming, and translating, as long as a person reviews the result.</p><p>For decisions that seriously affect people, use AI only as an assistant and keep a human in charge. Before building, ask four questions: Is the task well defined? Is there good data? What happens when the system is wrong? Who is accountable? The demo below lets you practice matching tasks to tools.</p></details>
+<h3>Try it</h3>
+<div class="box"><h3>Pick the right tool</h3><p>Choose a task and see which approach fits best, and why.</p><div class="tasks"><button class="btn alt task" data-t="0">Calculate sales tax on a receipt</button><button class="btn alt task" data-t="1">Sort 10,000 photos by whether they show a dog</button><button class="btn alt task" data-t="2">Draft a friendly reply to a customer email</button><button class="btn alt task" data-t="3">Decide who gets a school scholarship</button><button class="btn alt task" data-t="4">Summarize a 40-page report for a meeting</button></div><div class="out" id="tout">// Select a task to see the recommendation.</div></div>
+<h3>Check your understanding</h3>
+<div id="quiz">
+<fieldset><legend>What is a hallucination in generative AI?</legend><label><input type="radio" name="q0" value="0"> A confident answer that is wrong or invented</label><label><input type="radio" name="q0" value="1"> A very slow response</label><label><input type="radio" name="q0" value="2"> A picture the model cannot display</label></fieldset>
+<fieldset><legend>You plan to use an AI-generated statistic in a report. What should you do first?</legend><label><input type="radio" name="q1" value="0"> Use it as is, since AI is always accurate</label><label><input type="radio" name="q1" value="1"> Check it against a reliable source</label><label><input type="radio" name="q1" value="2"> Ask the model to repeat it more confidently</label></fieldset>
+<fieldset><legend>Which task is best handled by ordinary code instead of AI?</legend><label><input type="radio" name="q2" value="0"> Drafting a poem</label><label><input type="radio" name="q2" value="1"> Calculating sales tax with a fixed formula</label><label><input type="radio" name="q2" value="2"> Grouping similar customers</label></fieldset>
+<button class="btn" id="check">Check answers</button><div class="msg" id="qmsg" aria-live="polite"></div></div>
+<p style="margin-top:36px"><a href="module3.html">← Previous module</a> &nbsp; <a href="references.html" class="next">See references →</a></p>
+</main>
+<script src="shared.js"></script>
+</body>
+</html>

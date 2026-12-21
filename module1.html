@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Module 1 | AI Horizon</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&family=Manrope:wght@400;500;600;700&family=Unbounded:wght@500;600;800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-mod="1">
+<div class="topbar"><strong>AI Horizon</strong><button class="side-btn" id="menu" aria-label="Open menu">Menu</button></div>
+<aside>
+ <h1><span>AI Horizon</span></h1>
+ <nav>
+  <a href="index.html">Home dashboard</a>
+  <a href="module1.html" class="active">Module 1: ML fundamentals</a>
+  <a href="module2.html">Module 2: Generative AI</a>
+  <a href="module3.html">Module 3: AI ethics</a>
+  <a href="module4.html">Module 4: AI in the real world</a>
+  <a href="glossary.html">Glossary</a>
+  <a href="references.html">References</a>
+ </nav>
+ <div class="progress-box">
+  <h4>Academy progress</h4>
+  <div class="bar"><div class="fill" id="bar"></div></div>
+  <div id="pct">0% complete</div>
+  <div id="badges" style="margin:6px 0 10px">Badges: none yet</div>
+  <button class="side-btn" id="theme">Toggle light/dark</button>
+ </div>
+</aside>
+<main>
+<div class="art" data-art="1"></div>
+<h2>Module 1: ML fundamentals</h2>
+<p class="lead">Machine learning lets a program find patterns in data instead of following hand-written rules.</p>
+<h3>Lessons</h3>
+<details open><summary>What is a model?</summary><p>A model is a function with adjustable numbers called parameters. You give it an input, such as the size of a house, and it returns a prediction, such as a price. Before training, the parameters are set to arbitrary values, so the predictions are poor. Training nudges those parameters until the predictions match the examples the model has seen.</p><p>A simple model might have just two parameters, a slope and an intercept, which is exactly what you will watch change in the demo below. Large modern models have billions of parameters, but the idea is the same: numbers inside the model are tuned using data, so nobody has to write the rules by hand.</p></details>
+<details><summary>Supervised vs. unsupervised</summary><p>Supervised learning uses labeled examples: a photo paired with the word “cat”, or an email paired with the label “spam”. The model learns the link between input and label, then predicts labels for new inputs. Most everyday AI, from spam filters to price predictors, is supervised.</p><p>Unsupervised learning has no labels. The model looks for structure on its own, such as grouping customers with similar habits or spotting an unusual transaction. A third family, reinforcement learning, learns by trial and error: it takes actions, receives rewards or penalties, and gradually favors the actions that earn more reward. Game-playing and robot-control systems often use it. Knowing which kind of data you have usually tells you which kind of learning to use.</p></details>
+<details><summary>Loss and gradient descent</summary><p>Loss is a single number that measures how wrong a model is. If the model predicts a price of 300 thousand dollars and the true price was 350 thousand, the loss reflects that gap, usually by squaring the errors and averaging them. A lower loss means better predictions.</p><p>Gradient descent is how the model improves. For every parameter, it works out which direction would lower the loss and then moves a small step that way. The size of that step is called the learning rate. Too small and training crawls; too large and the model overshoots and bounces around. Repeating the process thousands or millions of times walks the model downhill toward low loss, the way a hiker follows the slope down into a valley.</p></details>
+<details><summary>Overfitting and testing</summary><p>A model that memorizes its training data instead of learning the underlying pattern has overfit. It scores almost perfectly on examples it has seen and badly on anything new, like a student who memorized last year’s answer key. The opposite problem, underfitting, happens when a model is too simple to capture the pattern at all.</p><p>To catch overfitting, split your data before training. The training set teaches the model, while a separate test set, which the model never sees during training, measures how well it handles new data. If training accuracy is high but test accuracy is low, the model has overfit. Remedies include collecting more data, simplifying the model, and stopping training earlier.</p></details>
+<h3>Try it</h3>
+<div class="box"><h3>Train a line</h3><p>The line starts in the wrong place. Each step of gradient descent moves it closer to the data.</p><canvas id="cv" width="600" height="300" role="img" aria-label="Scatter plot with a line being fitted"></canvas><div style="margin-top:12px"><button class="btn" id="t1">Train 1 step</button><button class="btn" id="t20">Train 20 steps</button><button class="btn alt" id="rs">Reset</button></div><div class="out" id="loss"></div></div>
+<h3>Check your understanding</h3>
+<div id="quiz">
+<fieldset><legend>What does the loss value measure?</legend><label><input type="radio" name="q0" value="0"> How wrong the predictions are</label><label><input type="radio" name="q0" value="1"> How fast the model runs</label><label><input type="radio" name="q0" value="2"> How much data was used</label></fieldset>
+<fieldset><legend>Which setup uses labeled examples?</legend><label><input type="radio" name="q1" value="0"> Unsupervised learning</label><label><input type="radio" name="q1" value="1"> Supervised learning</label><label><input type="radio" name="q1" value="2"> Neither</label></fieldset>
+<fieldset><legend>A model scores perfectly on training data but poorly on new data. This is called:</legend><label><input type="radio" name="q2" value="0"> Underfitting</label><label><input type="radio" name="q2" value="1"> Normalization</label><label><input type="radio" name="q2" value="2"> Overfitting</label></fieldset>
+<button class="btn" id="check">Check answers</button><div class="msg" id="qmsg" aria-live="polite"></div></div>
+<p style="margin-top:36px"><a href="module2.html" class="next">Next module →</a></p>
+</main>
+<script src="shared.js"></script>
+</body>
+</html>

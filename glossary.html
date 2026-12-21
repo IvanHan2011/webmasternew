@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Glossary | AI Horizon</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&family=Manrope:wght@400;500;600;700&family=Unbounded:wght@500;600;800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-mod="0">
+<div class="topbar"><strong>AI Horizon</strong><button class="side-btn" id="menu" aria-label="Open menu">Menu</button></div>
+<aside>
+ <h1><span>AI Horizon</span></h1>
+ <nav>
+  <a href="index.html">Home dashboard</a>
+  <a href="module1.html">Module 1: ML fundamentals</a>
+  <a href="module2.html">Module 2: Generative AI</a>
+  <a href="module3.html">Module 3: AI ethics</a>
+  <a href="module4.html">Module 4: AI in the real world</a>
+  <a href="glossary.html" class="active">Glossary</a>
+  <a href="references.html">References</a>
+ </nav>
+ <div class="progress-box">
+  <h4>Academy progress</h4>
+  <div class="bar"><div class="fill" id="bar"></div></div>
+  <div id="pct">0% complete</div>
+  <div id="badges" style="margin:6px 0 10px">Badges: none yet</div>
+  <button class="side-btn" id="theme">Toggle light/dark</button>
+ </div>
+</aside>
+<main>
+<h2>Glossary</h2><p class="lead">Every key term from the four modules. Search, or filter by module.</p>
+<div class="tools"><div class="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input id="q" type="search" placeholder="Search terms, e.g. loss" aria-label="Search glossary" autocomplete="off"></div>
+<div class="fchips" id="fc"><button class="fchip" data-m="0" aria-pressed="true">All</button><button class="fchip" data-m="1" aria-pressed="false">Module 1</button><button class="fchip" data-m="2" aria-pressed="false">Module 2</button><button class="fchip" data-m="3" aria-pressed="false">Module 3</button><button class="fchip" data-m="4" aria-pressed="false">Module 4</button></div></div>
+<div class="count" id="gc" aria-live="polite"></div>
+<div class="ggrid" id="gl"></div>
+</main>
+<script src="shared.js"></script>
+</body>
+</html>

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Module 3 | AI Horizon</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&family=Manrope:wght@400;500;600;700&family=Unbounded:wght@500;600;800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-mod="3">
+<div class="topbar"><strong>AI Horizon</strong><button class="side-btn" id="menu" aria-label="Open menu">Menu</button></div>
+<aside>
+ <h1><span>AI Horizon</span></h1>
+ <nav>
+  <a href="index.html">Home dashboard</a>
+  <a href="module1.html">Module 1: ML fundamentals</a>
+  <a href="module2.html">Module 2: Generative AI</a>
+  <a href="module3.html" class="active">Module 3: AI ethics</a>
+  <a href="module4.html">Module 4: AI in the real world</a>
+  <a href="glossary.html">Glossary</a>
+  <a href="references.html">References</a>
+ </nav>
+ <div class="progress-box">
+  <h4>Academy progress</h4>
+  <div class="bar"><div class="fill" id="bar"></div></div>
+  <div id="pct">0% complete</div>
+  <div id="badges" style="margin:6px 0 10px">Badges: none yet</div>
+  <button class="side-btn" id="theme">Toggle light/dark</button>
+ </div>
+</aside>
+<main>
+<div class="art" data-art="3"></div>
+<h2>Module 3: AI ethics</h2>
+<p class="lead">AI systems affect real people, so builders are responsible for fairness, privacy, and transparency.</p>
+<h3>Lessons</h3>
+<details open><summary>Bias in data</summary><p>Models learn only from the data they are given. If that data under-represents some groups or reflects past unfair decisions, the model can repeat and even amplify those patterns. In 2018, the Gender Shades study found that several commercial facial-analysis systems made far more errors on darker-skinned women than on lighter-skinned men, largely because of unbalanced data.</p><p>Bias can enter at many stages: which data is collected, how it is labeled, what the model is asked to optimize, and where it is deployed. Reducing it means testing performance separately for different groups, collecting more representative data, and asking who might be harmed if the system is wrong. A single overall accuracy number can hide serious gaps.</p></details>
+<details><summary>Privacy</summary><p>AI systems often run on personal data such as messages, photos, locations, and health records, so protecting it is part of building responsibly. A useful rule is data minimization: collect only what the system truly needs, and keep it only as long as it is useful.</p><p>Protect what you hold with measures such as encryption, access controls, and removing names or other identifiers where possible. Be open about it as well: tell people what is collected, why, and how to opt out or request deletion. Models can sometimes memorize and later repeat fragments of their training data, so sensitive information should not be fed into a system unless it is truly necessary and permitted. Privacy laws, such as GDPR in Europe and COPPA in the United States, set legal limits.</p></details>
+<details><summary>Transparency and accountability</summary><p>People should know when AI is part of a decision that affects them, and they should be able to ask why. Transparency means documenting what a system does, what data it was trained on, and where it is likely to fail. Explainability goes a step further by giving reasons a person can follow, such as which factors most influenced a result.</p><p>Accountability means that a named person or team remains responsible for the system’s outcomes. “The algorithm did it” is not an acceptable answer. Good practice includes publishing contact information, offering a clear appeals process, and keeping records so mistakes can be traced and fixed. The NIST AI Risk Management Framework, listed in the references, offers practical guidance on managing these risks.</p></details>
+<details><summary>Human oversight</summary><p>The more a decision affects someone’s health, money, freedom, or education, the more important it is to keep a person involved. Human oversight means a trained person can review the AI’s output, understand its limits, and override it when needed. Hiring, medical diagnosis, loan approval, and criminal justice are common high-stakes examples.</p><p>Oversight only works if it is real. If reviewers are rushed, or trust the system so much that they approve everything automatically, the safeguard exists only on paper. This is known as automation bias. Strong designs show the system’s confidence, make overriding easy, and track how often humans disagree with the AI, so problems surface early.</p></details>
+<h3>Try it</h3>
+<div class="box"><h3>Responsible-AI checklist</h3><p>Imagine you are launching a school-schedule assistant. Tick each safeguard you have in place.</p><label><input type="checkbox" class="ck"> Tested with students from different backgrounds</label><label><input type="checkbox" class="ck"> Collects only the data it needs</label><label><input type="checkbox" class="ck"> Tells students when AI makes a suggestion</label><label><input type="checkbox" class="ck"> A teacher can review and override schedules</label><label><input type="checkbox" class="ck"> A contact is listed for questions and complaints</label><div class="out" id="cout">0 of 5 safeguards in place.</div></div>
+<h3>Check your understanding</h3>
+<div id="quiz">
+<fieldset><legend>Why can a model be biased?</legend><label><input type="radio" name="q0" value="0"> Its training data is unbalanced</label><label><input type="radio" name="q0" value="1"> Computers dislike some people</label><label><input type="radio" name="q0" value="2"> It has too many tokens</label></fieldset>
+<fieldset><legend>Good privacy practice is to:</legend><label><input type="radio" name="q1" value="0"> Keep all data forever</label><label><input type="radio" name="q1" value="1"> Collect only what you need</label><label><input type="radio" name="q1" value="2"> Share data freely</label></fieldset>
+<fieldset><legend>For a high-stakes decision, you should:</legend><label><input type="radio" name="q2" value="0"> Let AI decide alone</label><label><input type="radio" name="q2" value="1"> Keep a human able to review and override</label><label><input type="radio" name="q2" value="2"> Hide that AI was used</label></fieldset>
+<button class="btn" id="check">Check answers</button><div class="msg" id="qmsg" aria-live="polite"></div></div>
+<p style="margin-top:36px"><a href="module2.html">← Previous module</a> &nbsp; <a href="module4.html" class="next">Next module →</a></p>
+</main>
+<script src="shared.js"></script>
+</body>
+</html>
